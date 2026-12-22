@@ -2,7 +2,7 @@
 
 <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="35" />
 Pedro Henrique
-<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="400" alt="Animação de programação" />
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="400" alt="Animação de programação" aling="center" />
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2FA8CC&center=true&vCenter=true&width=500&lines=Transformando+ideias+em+c%C3%B3digo;Desenvolvendo+solu%C3%A7%C3%B5es+com+tecnologia;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
